@@ -9,8 +9,8 @@ int main() {
     cin.tie(nullptr);
     cin >> T;
 
-    for (int i = 0; i < maxN; i++) {
-        memset(grid[i], -1, sizeof(grid[i]));
+    for (auto & i : grid) {
+        memset(i, -1, sizeof(i));
     }
 
     for (int i = 0; i < maxN; i++) {
