@@ -1,32 +1,44 @@
 #include <bits/stdc++.h>
 using namespace std;
+typedef long long ll;
 
-const int maxN = 1e3;
-int T, grid[maxN][maxN], M, N;
+constexpr int maxN = 401;
+int R, C, r[maxN][maxN];
 
-int main() {
+int main()
+{
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
-    cin >> T;
 
-    for (auto & i : grid) {
-        memset(i, -1, sizeof(i));
-    }
-
-    for (int i = 0; i < maxN; i++) {
-        for (int j = 0; j < maxN; j++) {
-            grid[i][j] = (j % 5 + (i * 2) % 5) % 5;
+    cin >> R >> C;
+    for (int i = 0; i < R; i++)
+    {
+        string s; cin >> s;
+        int latest = C;
+        for (int j = C - 1; j >= 0; j--)
+        {
+            if (s[j] == 'X') latest = j;
+            r[i][j] = latest;
         }
     }
 
-    for (int i = 0; i < T; i++) {
-        cin >> N >> M;
-        for (int j = 0; j < N; j++) {
-            for (int k = 0; k < M; k++) {
-                if (grid[j][k] == -1) cout << 4 << " ";
-                else cout << grid[j][k] << " ";
+    int maximum = 0;
+
+    for (int i = 0; i < R; i++)
+    {
+        for (int j = 0; j < C; j++)
+        {
+            int smallest = r[i][j];
+            for (int k = i; k < R; k++)
+            {
+                if (r[k][j] == j) break;
+                smallest = min(smallest, r[k][j]);
+                int width = smallest - j;
+                int height = k - i + 1;
+                maximum = max(maximum, 2*width + 2*height);
             }
-            cout << "\n";
         }
     }
+
+    cout << maximum - 1 << "\n";
 }
