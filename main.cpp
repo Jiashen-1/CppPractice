@@ -2,43 +2,49 @@
 using namespace std;
 typedef long long ll;
 
-constexpr int maxN = 401;
-int R, C, r[maxN][maxN];
+constexpr int maxN = 1e5 + 1;
+int N, S, dis[maxN], Q;
+bool has[maxN][101];
+set<pair<int, int>> apples[101];
 
 int main()
 {
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
 
-    cin >> R >> C;
-    for (int i = 0; i < R; i++)
+    cin >> N >> S;
+    for (int i = 1; i <= N; i++) cin >> dis[i];
+    for (int i = 1; i <= S; i++)
     {
-        string s; cin >> s;
-        int latest = C;
-        for (int j = C - 1; j >= 0; j--)
-        {
-            if (s[j] == 'X') latest = j;
-            r[i][j] = latest;
-        }
+        int s, a; cin >> s >> a;
+        has[s][a] = true;
+        apples[a].insert({dis[s], s});
     }
-
-    int maximum = 0;
-
-    for (int i = 0; i < R; i++)
+    cin >> Q;
+    for (int i = 0; i < Q; i++)
     {
-        for (int j = 0; j < C; j++)
+        char command; cin >> command;
+        if (command == 'A')
         {
-            int smallest = r[i][j];
-            for (int k = i; k < R; k++)
+            int s, k; cin >> s >> k;
+            if (!has[s][k]) { apples[k].insert({dis[s], s}); has[s][k] = true; }
+        } else if (command == 'S')
+        {
+            int s, k; cin >> s >> k;
+            if (has[s][k]) { apples[k].erase({dis[s], s}); has[s][k] = false; }
+        } else if (command == 'E')
+        {
+            int s, k; cin >> s >> k;
+            for (int j = 1; j <= 101; j++)
             {
-                if (r[k][j] == j) break;
-                smallest = min(smallest, r[k][j]);
-                int width = smallest - j;
-                int height = k - i + 1;
-                maximum = max(maximum, 2*width + 2*height);
+                if (has[s][j]) { apples[j].erase({dis[s], s}); has[s][j] = false; }
             }
+            dis[s] = k;
+        } else
+        {
+            int k; cin >> k;
+            if (!apples[k].empty()) cout << apples[k].begin()->second << "\n";
+            else cout << -1 << "\n";
         }
     }
-
-    cout << maximum - 1 << "\n";
 }

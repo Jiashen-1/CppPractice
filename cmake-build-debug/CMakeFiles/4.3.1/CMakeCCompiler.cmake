@@ -1,10 +1,10 @@
 set(CMAKE_C_COMPILER "D:/Applications/Development/CLion 2026.1.3/bin/mingw/bin/gcc.exe")
 set(CMAKE_C_COMPILER_ARG1 "")
 set(CMAKE_C_COMPILER_ID "GNU")
-set(CMAKE_C_COMPILER_VERSION "13.1.0")
+set(CMAKE_C_COMPILER_VERSION "15.2.0")
 set(CMAKE_C_COMPILER_VERSION_INTERNAL "")
 set(CMAKE_C_COMPILER_WRAPPER "")
-set(CMAKE_C_STANDARD_COMPUTED_DEFAULT "17")
+set(CMAKE_C_STANDARD_COMPUTED_DEFAULT "23")
 set(CMAKE_C_EXTENSIONS_COMPUTED_DEFAULT "ON")
 set(CMAKE_C_STANDARD_LATEST "23")
 set(CMAKE_C_COMPILE_FEATURES "c_std_90;c_function_prototypes;c_std_99;c_restrict;c_variadic_macros;c_std_11;c_static_assert;c_std_17;c_std_23")
@@ -23,6 +23,7 @@ set(CMAKE_C_COMPILER_ARCHITECTURE_ID "x86_64")
 
 
 
+
 set(CMAKE_AR "D:/Applications/Development/CLion 2026.1.3/bin/mingw/bin/ar.exe")
 set(CMAKE_C_COMPILER_AR "D:/Applications/Development/CLion 2026.1.3/bin/mingw/bin/gcc-ar.exe")
 set(CMAKE_RANLIB "D:/Applications/Development/CLion 2026.1.3/bin/mingw/bin/ranlib.exe")
@@ -30,9 +31,9 @@ set(CMAKE_C_COMPILER_RANLIB "D:/Applications/Development/CLion 2026.1.3/bin/ming
 set(CMAKE_LINKER "D:/Applications/Development/CLion 2026.1.3/bin/mingw/bin/ld.exe")
 set(CMAKE_LINKER_LINK "")
 set(CMAKE_LINKER_LLD "")
-set(CMAKE_C_COMPILER_LINKER "D:/Applications/Development/CLion 2026.1.3/bin/mingw/bin/ld.exe")
+set(CMAKE_C_COMPILER_LINKER "D:/Applications/Development/CLion 2026.1.3/bin/mingw/x86_64-w64-mingw32/bin/ld.exe")
 set(CMAKE_C_COMPILER_LINKER_ID "GNU")
-set(CMAKE_C_COMPILER_LINKER_VERSION 2.40)
+set(CMAKE_C_COMPILER_LINKER_VERSION 2.46)
 set(CMAKE_C_COMPILER_LINKER_FRONTEND_VARIANT GNU)
 set(CMAKE_MT "")
 set(CMAKE_TAPI "CMAKE_TAPI-NOTFOUND")
@@ -78,7 +79,7 @@ endif()
 
 
 
-set(CMAKE_C_IMPLICIT_INCLUDE_DIRECTORIES "D:/Applications/Development/CLion 2026.1.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include;D:/Applications/Development/CLion 2026.1.3/bin/mingw/include;D:/Applications/Development/CLion 2026.1.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/13.1.0/include-fixed;D:/Applications/Development/CLion 2026.1.3/bin/mingw/x86_64-w64-mingw32/include")
+set(CMAKE_C_IMPLICIT_INCLUDE_DIRECTORIES "D:/Applications/Development/CLion 2026.1.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/15.2.0/include;D:/Applications/Development/CLion 2026.1.3/bin/mingw/include;D:/Applications/Development/CLion 2026.1.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed;D:/Applications/Development/CLion 2026.1.3/bin/mingw/x86_64-w64-mingw32/include")
 set(CMAKE_C_IMPLICIT_LINK_LIBRARIES "")
 set(CMAKE_C_IMPLICIT_LINK_DIRECTORIES "")
 set(CMAKE_C_IMPLICIT_LINK_FRAMEWORK_DIRECTORIES "")

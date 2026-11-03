@@ -11,31 +11,31 @@
 			"cmake" : "D:/Applications/Development/CLion 2026.1.3/bin/cmake/win/x64/bin/cmake.exe",
 			"cpack" : "D:/Applications/Development/CLion 2026.1.3/bin/cmake/win/x64/bin/cpack.exe",
 			"ctest" : "D:/Applications/Development/CLion 2026.1.3/bin/cmake/win/x64/bin/ctest.exe",
-			"root" : "D:/Applications/Development/CLion 2026.1.3/bin/cmake/win/x64/share/cmake-4.2"
+			"root" : "D:/Applications/Development/CLion 2026.1.3/bin/cmake/win/x64/share/cmake-4.3"
 		},
 		"version" : 
 		{
 			"isDirty" : false,
 			"major" : 4,
-			"minor" : 2,
-			"patch" : 2,
-			"string" : "4.2.2",
+			"minor" : 3,
+			"patch" : 1,
+			"string" : "4.3.1",
 			"suffix" : ""
 		}
 	},
 	"objects" : 
 	[
 		{
-			"jsonFile" : "codemodel-v2-c4ddcaea92ebd9bcb96d.json",
+			"jsonFile" : "codemodel-v2-5331fcfef5fbd145a822.json",
 			"kind" : "codemodel",
 			"version" : 
 			{
 				"major" : 2,
-				"minor" : 9
+				"minor" : 10
 			}
 		},
 		{
-			"jsonFile" : "cache-v2-2e063fa38a51df8b8d87.json",
+			"jsonFile" : "cache-v2-01fbc2d75a9775e64ed7.json",
 			"kind" : "cache",
 			"version" : 
 			{
@@ -44,7 +44,7 @@
 			}
 		},
 		{
-			"jsonFile" : "cmakeFiles-v1-e195f41c3f4f81cf1d68.json",
+			"jsonFile" : "cmakeFiles-v1-877bc0ab241530a3efb1.json",
 			"kind" : "cmakeFiles",
 			"version" : 
 			{
@@ -53,12 +53,12 @@
 			}
 		},
 		{
-			"jsonFile" : "toolchains-v1-47e5782b10922291bc30.json",
+			"jsonFile" : "toolchains-v1-94747fbdb5543e9d5e4b.json",
 			"kind" : "toolchains",
 			"version" : 
 			{
 				"major" : 1,
-				"minor" : 0
+				"minor" : 1
 			}
 		}
 	],
@@ -66,7 +66,7 @@
 	{
 		"cache-v2" : 
 		{
-			"jsonFile" : "cache-v2-2e063fa38a51df8b8d87.json",
+			"jsonFile" : "cache-v2-01fbc2d75a9775e64ed7.json",
 			"kind" : "cache",
 			"version" : 
 			{
@@ -76,7 +76,7 @@
 		},
 		"cmakeFiles-v1" : 
 		{
-			"jsonFile" : "cmakeFiles-v1-e195f41c3f4f81cf1d68.json",
+			"jsonFile" : "cmakeFiles-v1-877bc0ab241530a3efb1.json",
 			"kind" : "cmakeFiles",
 			"version" : 
 			{
@@ -86,22 +86,22 @@
 		},
 		"codemodel-v2" : 
 		{
-			"jsonFile" : "codemodel-v2-c4ddcaea92ebd9bcb96d.json",
+			"jsonFile" : "codemodel-v2-5331fcfef5fbd145a822.json",
 			"kind" : "codemodel",
 			"version" : 
 			{
 				"major" : 2,
-				"minor" : 9
+				"minor" : 10
 			}
 		},
 		"toolchains-v1" : 
 		{
-			"jsonFile" : "toolchains-v1-47e5782b10922291bc30.json",
+			"jsonFile" : "toolchains-v1-94747fbdb5543e9d5e4b.json",
 			"kind" : "toolchains",
 			"version" : 
 			{
 				"major" : 1,
-				"minor" : 0
+				"minor" : 1
 			}
 		}
 	}
