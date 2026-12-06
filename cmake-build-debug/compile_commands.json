@@ -1,8 +1,0 @@
-[
-{
-  "directory": "E:/Scripting/CppPractice/cmake-build-debug",
-  "command": "\"D:\\Applications\\Development\\CLion 2026.1.3\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++17 -fdiagnostics-color=always -Wall -Wextra -o CMakeFiles\\cp.dir\\main.cpp.obj -c E:\\Scripting\\CppPractice\\main.cpp",
-  "file": "E:/Scripting/CppPractice/main.cpp",
-  "output": "E:/Scripting/CppPractice/cmake-build-debug/CMakeFiles/cp.dir/main.cpp.obj"
-}
-]
